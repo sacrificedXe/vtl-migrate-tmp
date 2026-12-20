@@ -1,0 +1,14 @@
+librosa==1.0.1
+matplotlib==3.11.1
+numba==0.68.1
+numpy==2.5.5
+onnxruntime==1.28.0
+pandas==2.3.3
+praat-parselmouth==0.4.7
+requests==2.34.2
+scikit-image==0.26.0
+scikit-learn==1.9.0
+scipy==1.18.0
+soundfile==0.14.0
+torch==2.13.0
+torchaudio==2.11.1
